@@ -1,216 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Download PlanarNest</title>
-    <meta name="description" content="PlanarNest sales and downloads have ended.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap"
-        rel="stylesheet">
-    <link rel="icon" type="image/png" href="../assets/logo-black.png">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17996782229"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'AW-17996782229');
-    </script>
-    <!-- Reddit Pixel -->
-    <script>
-        !function (w, d) { if (!w.rdt) { var p = w.rdt = function () { p.sendEvent ? p.sendEvent.apply(p, arguments) : p.callQueue.push(arguments) }; p.callQueue = []; var t = d.createElement("script"); t.src = "https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_ik6uhcu5yqa3", t.async = !0; var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(t, s) } }(window, document); rdt('init', 'a2_ik6uhcu5yqa3'); rdt('track', 'PageVisit');
-    </script>
-    <!-- End Reddit Pixel -->
-    <style>
-        :root {
-            --bg-void: #030005;
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --glass-bg: rgba(255, 255, 255, 0.03);
-            --primary-glow: #6366f1;
-            --accent-teal: #2dd4bf;
-            --text-main: #ffffff;
-            --text-muted: #888899;
-            --font-display: 'Outfit', sans-serif;
-            --font-body: 'Inter', sans-serif;
-            --ease-elastic: cubic-bezier(0.19, 1, 0.22, 1);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            background-color: var(--bg-void);
-            color: var(--text-main);
-            font-family: var(--font-body);
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            min-height: 100vh;
-        }
-
-        .noise-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
-            pointer-events: none;
-            z-index: 9999;
-            mix-blend-mode: overlay;
-        }
-
-        .ambient-orbs {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            overflow: hidden;
-            pointer-events: none;
-        }
-
-        .orb {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(100px);
-            opacity: 0.5;
-        }
-
-        .orb-1 {
-            width: 60vw;
-            height: 60vw;
-            background: radial-gradient(circle, rgba(99, 102, 241, 0.15), transparent 70%);
-            top: -20%;
-            left: -10%;
-        }
-
-        .orb-2 {
-            width: 40vw;
-            height: 40vw;
-            background: radial-gradient(circle, rgba(167, 139, 250, 0.1), transparent 70%);
-            bottom: -10%;
-            right: -10%;
-        }
-
-        /* Layout */
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 0 24px;
-            position: relative;
-            z-index: 10;
-        }
-
-        /* Back link */
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            padding: 40px 0 0;
-            transition: color 0.3s;
-        }
-
-        .back-link:hover {
-            color: #fff;
-        }
-
-        .back-link svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        /* Page Header */
-        .page-header {
-            text-align: center;
-            padding: 80px 0 60px;
-        }
-
-        .page-header h1 {
-            font-family: var(--font-display);
-            font-size: 3rem;
-            font-weight: 700;
-            letter-spacing: -0.04em;
-            margin-bottom: 16px;
-            background: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0.6) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .page-header p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-            line-height: 1.6;
-        }
-
-        /* Footer */
-        .page-footer {
-            text-align: center;
-            padding: 40px 0;
-            border-top: 1px solid var(--glass-border);
-            color: var(--text-muted);
-            font-size: 0.8rem;
-        }
-
-        .page-footer a {
-            color: var(--text-muted);
-            text-decoration: none;
-            margin: 0 12px;
-            transition: color 0.3s;
-        }
-
-        .page-footer a:hover {
-            color: #fff;
-        }
-
-        /* Responsive */
-        @media (max-width: 600px) {
-            .page-header h1 {
-                font-size: 2rem;
-            }
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Downloads have ended | PlanarNest</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="/style.css?v=customer-info">
+    <link rel="icon" type="image/png" href="/assets/logo-black.png">
 </head>
-
 <body>
-    <div class="noise-overlay"></div>
-    <div class="ambient-orbs">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-    </div>
-
-    <div class="container">
-        <a href="/" class="back-link">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-            </svg>
-            Back to Home
-        </a>
-
-        <div class="page-header">
-            <h1>PlanarNest</h1>
-            <p lang="ko">판매가 중지되었습니다</p>
-            <p><a href="mailto:contact@planarnest.com" style="color: inherit;">contact@planarnest.com</a></p>
-        </div>
-    </div>
-    <footer class="page-footer">
-        <div class="container">
-            &copy; 2026 PlanarNest. All rights reserved.
+    <header>
+        <a class="logo" href="/"><img src="/assets/logo-black.png" alt="" width="32" height="32">PlanarNest</a>
+        <nav aria-label="Customer information">
+            <a href="/eula.html">License</a>
+            <a href="/refund-policy.html">Refunds</a>
             <a href="/terms.html">Terms</a>
             <a href="/privacy-policy.html">Privacy</a>
-        </div>
+        </nav>
+    </header>
+
+    <main class="document">
+        <h1>Downloads have ended</h1>
+        <p class="sales-notice" lang="ko">판매가 중지되었습니다</p>
+        <p>PlanarNest is no longer available for download through this website.</p>
+        <p>For questions about an existing license, email <a href="mailto:contact@planarnest.com">contact@planarnest.com</a>.</p>
+    </main>
+
+    <footer>
+        <span>&copy; 2026 PlanarNest</span>
+        <a href="mailto:contact@planarnest.com">contact@planarnest.com</a>
     </footer>
 </body>
-
 </html>
