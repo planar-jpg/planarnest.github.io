@@ -15,9 +15,6 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="assets/logo-black.png">
     <meta name="p:domain_verify" content="f5bf5da337d654c7e3acb5007ae3606d" />
-    <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
-    <script>window.lemonSqueezyAffiliateConfig = { store: "planarnest" };</script>
-    <script src="https://lmsqueezy.com/affiliate.js" defer></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17996782229"></script>
     <script>
@@ -25,22 +22,6 @@
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'AW-17996782229');
-
-        function gtag_report_conversion(url) {
-            var callback = function () {
-                if (typeof (url) !== 'undefined') {
-                    window.location = url;
-                }
-            };
-            gtag('event', 'conversion', {
-                send_to: 'AW-17996782229/B4U_CPKQ74McEJW1xIVD',
-                value: 1.0,
-                currency: 'KRW',
-                event_callback: callback
-            });
-            window.setTimeout(callback, 900);
-            return false;
-        }
     </script>
     <!-- Reddit Pixel -->
     <script>
@@ -65,7 +46,7 @@
             <div class="nav-links">
                 <a href="#features">Features</a>
                 <a href="#pricing">Pricing</a>
-                <a href="#" class="btn btn-sm btn-glass">v1.0 Beta</a>
+                <button type="button" class="btn btn-sm btn-glass" data-sales-closed>v1.0 Beta</button>
             </div>
         </div>
     </nav>
@@ -75,8 +56,7 @@
             <div class="hero-layout">
                 <div class="hero-content">
                     <div class="pill-badge reveal-on-scroll">
-                        <span class="pill-new">NEW</span>
-                        <span>v1.0 Beta Available</span>
+                        <span>v1.0 Beta</span>
                     </div>
                     <h1 class="hero-title reveal-on-scroll delay-1">
                         THE NESTING<br>
@@ -86,14 +66,13 @@
                         Stop wasting material. Zero-config nesting that pays for itself in a single job.
                     </p>
                     <div class="hero-actions reveal-on-scroll delay-3">
-                        <a href="https://github.com/junbyjun1238/Planarnest/releases/download/v0.1.30-demo/PlanarNest_0.1.30_x64-setup.exe" class="btn btn-xl btn-primary magnetic-btn" id="download-btn"
-                            data-download-url="https://github.com/junbyjun1238/Planarnest/releases/download/v0.1.30-demo/PlanarNest_0.1.30_x64-setup.exe">
+                        <button type="button" class="btn btn-xl btn-primary magnetic-btn" id="download-btn" data-sales-closed>
                             <span>Download for Free</span>
-                            <div class="btn-glow"></div>
-                        </a>
-                        <a href="#" class="btn btn-primary magnetic-btn buy-now-btn"
-                            style="padding: 16px 48px; font-size: 1.1rem;">Buy Now</a>
-                        <span class="sub-text">macOS coming soon</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button type="button" class="btn btn-primary magnetic-btn buy-now-btn" data-sales-closed
+                            style="padding: 16px 48px; font-size: 1.1rem;">Buy Now</button>
+                        <noscript lang="ko">판매가 중지되었습니다</noscript>
                     </div>
                 </div>
 
@@ -267,172 +246,11 @@
                 <h2 style="font-size: 3rem;">$34</h2>
                 <p style="margin-bottom: 30px; font-size: 1.2rem; color: white;">Lifetime License</p>
                 <p style="margin-bottom: 40px; color: var(--text-muted);">Pay once. Use forever. No recurring fees.</p>
-                <a href="#" class="btn btn-primary magnetic-btn buy-now-btn"
-                    style="padding: 16px 48px; font-size: 1.1rem; display: inline-block;">Buy
-                    Now</a>
+                <button type="button" class="btn btn-primary magnetic-btn buy-now-btn" data-sales-closed
+                    style="padding: 16px 48px; font-size: 1.1rem; display: inline-block;">Buy Now</button>
             </div>
         </div>
     </section>
-
-    <!-- Terms Agreement Modal -->
-    <div id="terms-modal"
-        style="display:none; position:fixed; inset:0; z-index:10000; background:rgba(0,0,0,0.7); backdrop-filter:blur(8px); align-items:center; justify-content:center;">
-        <div
-            style="background:#0d0d12; border:1px solid rgba(255,255,255,0.1); border-radius:24px; padding:48px 40px; max-width:420px; width:90%; text-align:center; position:relative; box-shadow:0 40px 80px rgba(0,0,0,0.6);">
-            <button id="modal-close"
-                style="position:absolute; top:16px; right:20px; background:none; border:none; color:#888; font-size:1.4rem; cursor:pointer;">&times;</button>
-            <h3
-                style="font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:700; color:#fff; margin-bottom:24px; letter-spacing:-0.02em;">
-                Do you agree to the Terms?</h3>
-            <p style="margin-bottom:20px;"><a href="/terms.html" target="_blank" rel="noopener noreferrer"
-                    style="color:#888; font-size:0.85rem; text-decoration:underline;">View Terms →</a></p>
-            <label
-                style="display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; margin-bottom:32px; color:rgba(255,255,255,0.8); font-size:0.95rem;">
-                <input type="checkbox" id="terms-checkbox"
-                    style="width:18px; height:18px; accent-color:#6366f1; cursor:pointer;">
-                <span>I agree</span>
-            </label>
-            <a id="modal-buy-btn"
-                href="https://planarnest.lemonsqueezy.com/checkout/buy/f40bb84a-f7a2-43ce-9e69-9ff3fe4ea5f8"
-                class="btn btn-primary lemonsqueezy-button"
-                style="padding:14px 44px; font-size:1rem; font-weight:600; border-radius:99px; pointer-events:none; opacity:0.35; transition:all 0.3s; display:inline-block; text-decoration:none; background:white; color:black; border:1px solid white;">Buy
-                Now</a>
-        </div>
-    </div>
-
-    <script>
-        (function () {
-            var modal = document.getElementById('terms-modal');
-            var checkbox = document.getElementById('terms-checkbox');
-            var buyBtn = document.getElementById('modal-buy-btn');
-            var closeBtn = document.getElementById('modal-close');
-
-            document.querySelectorAll('.buy-now-btn').forEach(function (btn) {
-                btn.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    checkbox.checked = false;
-                    buyBtn.style.pointerEvents = 'none';
-                    buyBtn.style.opacity = '0.35';
-                    buyBtn.style.boxShadow = 'none';
-                    modal.style.display = 'flex';
-                });
-            });
-
-            checkbox.addEventListener('change', function () {
-                if (checkbox.checked) {
-                    buyBtn.style.pointerEvents = 'auto';
-                    buyBtn.style.opacity = '1';
-                    buyBtn.style.boxShadow = '0 0 30px rgba(255,255,255,0.3)';
-                } else {
-                    buyBtn.style.pointerEvents = 'none';
-                    buyBtn.style.opacity = '0.35';
-                    buyBtn.style.boxShadow = 'none';
-                }
-            });
-
-            closeBtn.addEventListener('click', function () { modal.style.display = 'none'; });
-            modal.addEventListener('click', function (e) { if (e.target === modal) modal.style.display = 'none'; });
-        })();
-    </script>
-
-    <script>
-        (function () {
-            var REDDIT_ATTR_KEY = 'pn_reddit_attrib_v1';
-            var REDDIT_ATTR_TTL_MS = 7 * 24 * 60 * 60 * 1000;
-            var downloadBtn = document.getElementById('download-btn');
-            if (!downloadBtn) {
-                return;
-            }
-
-            function clearRedditAttribution() {
-                try {
-                    window.localStorage.removeItem(REDDIT_ATTR_KEY);
-                } catch (err) {
-                    // ignore storage errors
-                }
-            }
-
-            function markRedditAttribution() {
-                try {
-                    window.localStorage.setItem(REDDIT_ATTR_KEY, String(Date.now()));
-                } catch (err) {
-                    // ignore storage errors
-                }
-            }
-
-            function hasValidRedditAttribution() {
-                try {
-                    var raw = window.localStorage.getItem(REDDIT_ATTR_KEY);
-                    if (!raw) {
-                        return false;
-                    }
-                    var ts = Number(raw);
-                    if (!Number.isFinite(ts) || ts <= 0) {
-                        clearRedditAttribution();
-                        return false;
-                    }
-                    if ((Date.now() - ts) > REDDIT_ATTR_TTL_MS) {
-                        clearRedditAttribution();
-                        return false;
-                    }
-                    return true;
-                } catch (err) {
-                    return false;
-                }
-            }
-
-            function hasRedditAttributionQuery() {
-                var params;
-                try {
-                    params = new URLSearchParams(window.location.search || '');
-                } catch (err) {
-                    return false;
-                }
-                var utmSource = (params.get('utm_source') || '').toLowerCase();
-                if (utmSource === 'reddit') {
-                    return true;
-                }
-                var keys = params.keys();
-                for (var key = keys.next(); !key.done; key = keys.next()) {
-                    if (/^rdt_/i.test(key.value)) {
-                        return true;
-                    }
-                }
-                return false;
-            }
-
-            if (hasRedditAttributionQuery()) {
-                markRedditAttribution();
-            }
-
-            downloadBtn.addEventListener('click', function (e) {
-                e.preventDefault();
-
-                if (hasValidRedditAttribution() && typeof window.rdt === 'function') {
-                    window.rdt('track', 'Lead');
-                    clearRedditAttribution();
-                }
-
-                var downloadUrl = downloadBtn.dataset.downloadUrl || downloadBtn.getAttribute('href');
-                if (!downloadUrl) {
-                    return;
-                }
-
-                if (typeof window.gtag_report_conversion === 'function') {
-                    window.gtag_report_conversion(downloadUrl);
-                    return;
-                }
-
-                var link = document.createElement('a');
-                link.href = downloadUrl;
-                link.rel = 'noopener noreferrer';
-                link.style.display = 'none';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-            });
-        })();
-    </script>
 
     <footer>
         <div class="container">
@@ -455,7 +273,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=sales-closed"></script>
 </body>
 
 </html>

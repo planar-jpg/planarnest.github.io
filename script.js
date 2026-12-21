@@ -1,3 +1,7 @@
+document.querySelectorAll('[data-sales-closed]').forEach(button => {
+    button.addEventListener('click', () => window.alert('판매가 중지되었습니다'));
+});
+
 document.addEventListener('DOMContentLoaded', () => {
 
     // --- 1. Premium Scroll Reveal ---
